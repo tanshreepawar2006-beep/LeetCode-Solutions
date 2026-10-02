@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0389-find-the-difference) |
+| [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 ## Counting
 |  |
 | ------- |
@@ -51,4 +53,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0389-find-the-difference) |
+## Math
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+## Greedy
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
