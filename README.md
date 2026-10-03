@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0389-find-the-difference) |
+| [0796-rotate-string](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0796-rotate-string) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -69,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
