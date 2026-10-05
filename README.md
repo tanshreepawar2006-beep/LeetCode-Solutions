@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Two Pointers
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Greedy
 |  |
 | ------- |
