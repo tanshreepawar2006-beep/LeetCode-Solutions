@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0242-valid-anagram) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0012-integer-to-roman](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
