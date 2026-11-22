@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 ## Math
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
@@ -155,4 +157,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0231-power-of-two](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
