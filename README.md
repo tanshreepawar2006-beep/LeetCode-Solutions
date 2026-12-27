@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0204-count-primes](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0367-valid-perfect-square](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0258-add-digits) |
 ## Z Algorithm
 |  |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Linked List
 |  |
@@ -220,4 +224,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
