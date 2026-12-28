@@ -1,12 +1,27 @@
 class Solution {
 public:
-    bool isPalindrome(int x) {
-        if (x<0 || (x%10 == 0 && x!=0)) return false;
-        long long rev = 0;
-        while (x>rev) {
-            rev = (rev*10) + (x%10);
-            x/=10;
+int reverse(int n) {
+      int revNum=0;
+
+      while(n!=0){
+        int dig=n%10;
+        if(revNum>INT_MAX/10 || revNum<INT_MIN/10){
+            return 0;
         }
-        return (rev == x || x == rev/10);
+        revNum = revNum * 10 + dig;
+        n=n/10;
+      }
+    
+      return revNum;
+}
+
+    bool isPalindrome(int n) {
+        if(n<0){
+            return false;
+        }
+       int revNum=reverse(n);
+        
+    
+    return n==revNum;
     }
 };
