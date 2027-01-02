@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0566-reshape-the-matrix](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0566-reshape-the-matrix) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0976-largest-perimeter-triangle](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0258-add-digits) |
+| [0566-reshape-the-matrix](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0566-reshape-the-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1929-concatenation-of-array](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 ## Number Theory
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0566-reshape-the-matrix](https://github.com/tanshreepawar2006-beep/LeetCode-Solutions/tree/master/0566-reshape-the-matrix) |
 ## Stack
 |  |
 | ------- |
